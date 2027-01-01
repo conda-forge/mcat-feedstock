@@ -3,7 +3,7 @@ bot:
   automerge: version
   version_updates:
     sources:
-    - github
+      - github
 
 shellcheck:
   enabled: true

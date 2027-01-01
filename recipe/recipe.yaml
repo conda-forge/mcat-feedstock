@@ -1,5 +1,5 @@
 context:
-  version: "0.6.9"
+  version: "0.8.0"
 
 package:
   name: mcat
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/Skardyy/mcat/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: e36278e7b23ad443726867f0f5061ba2795dea3d630ccd99e7eef50bacb545f6
+  sha256: 6e8f859205cdb4aab962f9514a438a63b23c2f2ac6aa141cdb10a7e6bf95900c
 
 build:
   number: 0
